@@ -1,50 +1,51 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=A8A8A8&center=true&vCenter=true&repeat=true&width=500&height=24&lines=Hey%2C+I'm+Jaeger.;My+dev+work+lives+at+%40JaeTheTech.;This+is+my+personal+account." alt="Typing SVG" />
+
+# Jaeger Stratton
+
+**IT technician and independent developer** · United Kingdom<br>
+Solo developer at [Svart Security](https://svartsecurity.org) · streaming on [JaeTheTechGaming](https://www.twitch.tv/jaethetechgaming)
+
+[![jaegergrs.com](https://img.shields.io/badge/jaegergrs.com-0a0a0a?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jaegergrs.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a0a0a?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jaegergrs/)
+[![Twitch](https://img.shields.io/badge/Twitch-JaeTheTechGaming-0a0a0a?style=for-the-badge&logo=twitch&logoColor=white)](https://www.twitch.tv/jaethetechgaming)
+
 </div>
 
-<br>
+### `> sites`
 
-<div align="center">
-  <code>$ whoami</code>
-</div>
+| Site | What it is |
+|---|---|
+| [jaegergrs.com](https://jaegergrs.com) | Professional hub: IT work, projects and contact |
+| [jaethetech.com](https://jaethetech.com) | Tech and gaming, home of the JaeTheTechGaming streams |
+| [greysignal.uk](https://greysignal.uk) | Grey Signal: extraction shooters and tactical FPS |
+| [svartsecurity.org](https://svartsecurity.org) | Svart Security: privacy and security tools |
 
-<br>
+### `> projects`
 
-### `> readme.js`
+| Project | Status | What it does |
+|---|---|---|
+| [JaegerGRS-Site](https://github.com/JaegerGRS/JaegerGRS-Site) | Live | Source of jaegergrs.com: a dependency-free static site on a Cloudflare Worker |
+| [GreySignal-site](https://github.com/JaegerGRS/GreySignal-site) | Active | The Grey Signal site, its Windows companion app and a Cloudflare Worker |
+| [Rig API](https://jaegergrs.com/projects/rig-api/) | Early access | Shows a PC's live specs on any website: one-click Windows agent and a one-line embed |
+| [Svart AI](https://jaegergrs.com/projects/svart-security/) | In development | A private desktop AI: the model runs on your own PC |
+| [JAE](https://github.com/JaegerGRS/JAE) | Prototype | Jaeger Adaptive Engine, a personal AI |
+| [Twitch-Clipper](https://github.com/JaegerGRS/Twitch-Clipper) | Planned | Finds the funny moments in Twitch streams and turns them into clips for other socials |
+
+### `> streams`
+
+- **JaeTheTechGaming** (main channel): [Twitch](https://www.twitch.tv/jaethetechgaming) · [schedule](https://www.twitch.tv/jaethetechgaming/schedule)
+- **Grey Signal** (extraction shooters): [Twitch](https://www.twitch.tv/grey_signal) · [YouTube](https://www.youtube.com/@Grey_Signal) · [greysignal.uk](https://greysignal.uk)
+
+### `> stack`
+
 ```js
-const jaeger = {
-  personal: 'JaegerGRS',
-  developer: '@JaeTheTech',
-  org:       'Svart Security',
-  site:      'jaethetech.com',
-  note:      'This is my personal GitHub account.',
+const stack = {
+  web:     ['HTML', 'CSS', 'JavaScript', 'Node.js'],
+  cloud:   ['Cloudflare Workers', 'D1', 'Durable Objects'],
+  desktop: ['C# / .NET', 'WiX installers'],
+  ai:      ['Python'],
 };
 ```
-
-> My projects, commits, and dev work all live on
-> [**@JaeTheTech**](https://github.com/JaeTheTech).
-> This account is personal — same person, separate
-> space.
-
-### `> projects.js`
-```js
-const work = [
-  { name: 'Personal AI',    where: '@JaeTheTech',
-    desc: 'Self-editing AI assistant' },
-  { name: 'Svart Security', where: '@JaeTheTech',
-    desc: 'Encrypted privacy toolkit' },
-  { name: 'JaeTheTech.com', where: '@JaeTheTech',
-    desc: 'Portfolio with passwordless auth' },
-];
-// All built from scratch — no frameworks.
-```
-
-### `> find-me`
-
-[![JaeTheTech](https://img.shields.io/badge/Dev_Account_%E2%86%92_@JaeTheTech-0a0a0a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JaeTheTech)
-[![Website](https://img.shields.io/badge/jaethetech.com-0a0a0a?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jaethetech.com)
-[![Svart Security](https://img.shields.io/badge/Svart_Security-0a0a0a?style=for-the-badge&logo=shieldsdotio&logoColor=white)](https://svartsecurity.org)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a0a0a?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jaegergrs/)
 
 ---
 <div align="center">

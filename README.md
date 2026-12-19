@@ -34,7 +34,7 @@ Solo developer at [Svart Security](https://svartsecurity.org) · streaming on [J
 ### `> streams`
 
 - **JaeTheTechGaming** (main channel): [Twitch](https://www.twitch.tv/jaethetechgaming) · [schedule](https://www.twitch.tv/jaethetechgaming/schedule)
-- **Grey Signal** (extraction shooters): [Twitch](https://www.twitch.tv/grey_signal) · [YouTube](https://www.youtube.com/@Grey_Signal) · [greysignal.uk](https://greysignal.uk)
+- **Grey Signal** (extraction shooters): [Twitch](https://www.twitch.tv/grey_signal) · [YouTube](https://www.youtube.com/@GreySignalYT) · [greysignal.uk](https://greysignal.uk)
 
 ### `> stack`
 
